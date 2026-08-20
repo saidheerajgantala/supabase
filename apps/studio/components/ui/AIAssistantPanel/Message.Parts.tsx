@@ -249,7 +249,7 @@ function MessagePartNotebookProposal({
     return <p className="text-xs text-danger px-4">{NOTEBOOK_FAILED_LABEL[mode]}</p>
   }
 
-  const { confirmState, onApprove, onDeny } = getManualToolApprovalHandlers({
+  const { confirmState, onApprove, onDeny, denyWithReason } = getManualToolApprovalHandlers({
     state,
     approval: toolPart.approval,
     addToolApprovalResponse,
@@ -264,6 +264,7 @@ function MessagePartNotebookProposal({
       confirmState={confirmState}
       onApprove={onApprove}
       onDeny={onDeny}
+      denyWithReason={denyWithReason}
     />
   )
 }
